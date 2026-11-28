@@ -11,11 +11,11 @@
   <!-- Top Header Bar -->
   <rect x="0" y="0" width="1608" height="60" fill="#0F172A" />
   <line x1="0" y1="60" x2="1608" y2="60" stroke="#1E293B" stroke-width="1" />
-  <text x="40" y="37" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Memorize Evolutivo — Arquitectura Relacional PostgreSQL</text>
+  <text x="40" y="37" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Memorize Evolutivo — PostgreSQL Relational Architecture</text>
   <rect x="1178" y="17" width="120" height="26" rx="13" fill="#1E3A8A" stroke="#3B82F6" stroke-width="1" />
-  <text x="1238" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">23 TABLAS</text>
+  <text x="1238" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">23 TABLES</text>
   <rect x="1310" y="17" width="128" height="26" rx="13" fill="#1E3A8A" stroke="#3B82F6" stroke-width="1" />
-  <text x="1374" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">26 RELACIONES FK</text>
+  <text x="1374" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">26 FK RELATIONS</text>
   <rect x="1450" y="17" width="118" height="26" rx="13" fill="#2563EB" />
   <text x="1509" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">UUID + JSONB</text>
 
@@ -53,7 +53,7 @@
       <text x="50" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">coins</text>
       <text x="258" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="50" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+8 columnas mas...</text>
+    <text x="50" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+8 more columns...</text>
     </g>
   
     <g>
@@ -85,7 +85,7 @@
       <text x="310" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">bestScore</text>
       <text x="518" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="310" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+5 columnas mas...</text>
+    <text x="310" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+5 more columns...</text>
     </g>
   
     <g>
@@ -117,7 +117,7 @@
       <text x="570" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">musicVolume</text>
       <text x="778" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="570" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    <text x="570" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 more columns...</text>
     </g>
   
     <g>
@@ -177,7 +177,7 @@
       <text x="1090" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">ownedBoards</text>
       <text x="1298" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text[]</text>
       
-    <text x="1090" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    <text x="1090" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 more columns...</text>
     </g>
   
     <g>
@@ -237,7 +237,7 @@
       <text x="50" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">score</text>
       <text x="258" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="50" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    <text x="50" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 more columns...</text>
     </g>
   
     <g>
@@ -301,7 +301,7 @@
       <text x="570" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">accuracy</text>
       <text x="778" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="570" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+5 columnas mas...</text>
+    <text x="570" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+5 more columns...</text>
     </g>
   
     <g>
@@ -333,7 +333,7 @@
       <text x="830" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">attempts</text>
       <text x="1038" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="830" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    <text x="830" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 more columns...</text>
     </g>
   
     <g>
@@ -365,7 +365,7 @@
       <text x="1090" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">metadata</text>
       <text x="1298" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">jsonb</text>
       
-    <text x="1090" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    <text x="1090" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 more columns...</text>
     </g>
   
     <g>
@@ -429,7 +429,7 @@
       <text x="50" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isStarted</text>
       <text x="258" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
       
-    <text x="50" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    <text x="50" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 more columns...</text>
     </g>
   
     <g>
@@ -461,7 +461,7 @@
       <text x="310" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isReady</text>
       <text x="518" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
       
-    <text x="310" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    <text x="310" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 more columns...</text>
     </g>
   
     <g>
@@ -557,7 +557,7 @@
       <text x="1090" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">data</text>
       <text x="1298" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">jsonb</text>
       
-    <text x="1090" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 columnas mas...</text>
+    <text x="1090" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 more columns...</text>
     </g>
   
     <g>
@@ -589,7 +589,7 @@
       <text x="1350" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">priceCoins</text>
       <text x="1558" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="1350" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 columnas mas...</text>
+    <text x="1350" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 more columns...</text>
     </g>
   
     <g>
@@ -653,7 +653,7 @@
       <text x="310" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">xpReward</text>
       <text x="518" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="310" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    <text x="310" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 more columns...</text>
     </g>
   
     <g>
@@ -685,7 +685,7 @@
       <text x="570" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isCompleted</text>
       <text x="778" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
       
-    <text x="570" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+1 columnas mas...</text>
+    <text x="570" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+1 more column...</text>
     </g>
   
     <g>
@@ -717,7 +717,7 @@
       <text x="830" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">target</text>
       <text x="1038" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
       
-    <text x="830" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+4 columnas mas...</text>
+    <text x="830" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+4 more columns...</text>
     </g>
   
     <g>
@@ -749,7 +749,7 @@
       <text x="1090" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isClaimed</text>
       <text x="1298" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
       
-    <text x="1090" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 columnas mas...</text>
+    <text x="1090" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 more columns...</text>
     </g>
   </g>
 </svg>
