@@ -1,202 +1,283 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <a href="https://portafoleo-kevin-m.vercel.app/" target="_blank">
-    <img src="assets/banner.png" alt="Kevin Mora - Desarrollador Full-Stack Junior" width="100%">
+  <!-- Header Principal -->
+  <a href="https://portafoleo-kevin-m.vercel.app/">
+    <img src="assets/banner.png" alt="Kevin Gregorio Mora Perez — Desarrollador de Software Full-Stack" width="100%" />
   </a>
 
   <br><br>
 
-  <!-- Quick Social & Interactive Badges -->
+  <!-- Accesos Directos & Contacto Rápido -->
   <p align="center">
-    <a href="https://portafoleo-kevin-m.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/🌐_Portafolio_3D-Ver_Online-00F0FF?style=for-the-badge&logo=vercel&logoColor=black&color=050914" alt="Portafolio Web">
+    <a href="https://portafoleo-kevin-m.vercel.app/">
+      <img src="https://img.shields.io/badge/Portafolio_3D-Explorar_en_Vivo-2563EB?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0B1120" alt="Portafolio 3D" />
     </a>
-    <a href="https://www.linkedin.com/in/kevin-mora94aa5738b" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Kevin_Mora-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <a href="https://portafoleo-kevin-m.vercel.app/CV-Kevin-Mora.pdf">
+      <img src="https://img.shields.io/badge/CV_PDF-Descargar-0EA5E9?style=for-the-badge&logo=googledocs&logoColor=white&labelColor=0B1120" alt="Descargar CV en PDF" />
     </a>
-    <a href="https://wa.me/573118283129?text=Hola%20Kevin%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo." target="_blank">
-      <img src="https://img.shields.io/badge/WhatsApp-Escríbeme-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+    <a href="https://www.linkedin.com/in/kevin-mora94aa5738b">
+      <img src="https://img.shields.io/badge/LinkedIn-Kevin_Mora-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" />
+    </a>
+    <a href="https://wa.me/573118283129?text=Hola%20Kevin%2C%20vi%20tu%20perfil%20de%20GitHub%20y%20quiero%20hablar%20contigo.">
+      <img src="https://img.shields.io/badge/WhatsApp-Contacto_Directo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1120" alt="WhatsApp Directo" />
     </a>
     <a href="mailto:Kevinmora2838@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-Kevinmora2838-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+      <img src="https://img.shields.io/badge/Email-Kevinmora2838-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Correo Electrónico" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=kevinmora18&style=for-the-badge&color=38BDF8&label=Visitas%20Perfil" alt="Visitas al Perfil">
+    <img src="https://komarev.com/ghpvc/?username=kevinmora18&style=for-the-badge&color=38BDF8&labelColor=0B1120&label=Visitas" alt="Visitas al Perfil" />
   </p>
 
   <p align="center">
-    <strong>📍 Piedecuesta, Santander, Colombia</strong> · 
-    <strong>🎓 Aprendiz SENA ADSO (Ficha 3172526)</strong> · 
-    <strong>⚡ Disponibilidad: Patrocinio SENA & Freelance</strong>
+    <strong>📍 Piedecuesta, Santander, Colombia</strong> ·
+    <strong>💼 Empleo, Etapa Práctica SENA ADSO &amp; Software a Medida</strong> ·
+    <strong>⚡ Respuesta garantizada en &lt; 24h</strong>
   </p>
 
 </div>
 
 ---
 
-### 🧬 Sobre Mí
+### 🧬 Perfil Profesional
 
-Soy **Kevin Gregorio Mora Perez**, desarrollador **Full-Stack Junior** enfocado en la construcción de **backends robustos con Node.js y bases de datos relacionales íntegras en PostgreSQL**, combinados con interfaces modernas, intuitivas y de alto rendimiento en **React y Next.js**.
+Soy **Kevin Gregorio Mora Perez**, **Desarrollador de Software Full-Stack** enfocado en construir soluciones web completas de principio a fin: **backends escalables y comunicación en tiempo real con Node.js, Express y Socket.IO**, **arquitecturas relacionales íntegras en PostgreSQL con Prisma ORM**, e **interfaces reactivas, rápidas e inmersivas en React, Next.js, TypeScript y Three.js**.
 
-Actualmente curso el tecnólogo en **Análisis y Desarrollo de Software (ADSO)** en el **SENA C.A.S.A. (Centro Agroempresarial y de Servicios Ambientales)** en Piedecuesta, Santander. Cuento con formación previa como **Técnico en Desarrollo de Software** y bachillerato académico con énfasis agroecológico, lo que me ha formado un pensamiento rigurosamente lógico, orientado a la resolución de problemas y al aprendizaje autodidacta ágil.
+Actualmente finalizo la tecnología en **Análisis y Desarrollo de Software (ADSO — Ficha 3172526)** en el **SENA C.A.S.A.** y cuento con titulación previa como **Técnico en Desarrollo de Software (SENA)**. Busco integrarme a un equipo de ingeniería mediante **vinculación laboral o contrato de aprendizaje SENA**, además de desarrollar **aplicaciones y sistemas a medida** para empresas y negocios.
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend, APIs &amp; Tiempo Real</h4>
+      <ul>
+        <li>Diseño de <b>APIs REST modulares</b> con Express 5, middlewares, validación y autenticación <b>JWT + bcrypt</b>.</li>
+        <li>Sincronización bidireccional de baja latencia con <b>WebSockets (Socket.IO)</b> para salas multijugador y eventos en vivo.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗄️ Ingeniería de Bases de Datos</h4>
+      <ul>
+        <li>Modelado relacional normalizado hasta <b>3FN</b> en <b>PostgreSQL</b> y <b>Prisma ORM</b> (esquemas reales de 23+ tablas).</li>
+        <li>Integridad referencial estricta, llaves primarias <b>UUID</b> y analítica flexible mediante columnas <b>JSONB</b>.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎨 Frontend Moderno &amp; Web 3D</h4>
+      <ul>
+        <li>Interfaces tipadas y de alto rendimiento con <b>React 18</b>, <b>Next.js 15</b>, <b>TypeScript</b> y <b>Tailwind CSS 4</b>.</li>
+        <li>Experiencias interactivas en <b>Three.js / React Three Fiber</b> optimizadas a 60 FPS tanto en escritorio como en móvil.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🚀 Producto &amp; Entrega Continua</h4>
+      <ul>
+        <li>Enfoque directo en conversión de negocio, experiencia de usuario sin fricción y código mantenible.</li>
+        <li>Contenerización con <b>Docker</b>, control de versiones en <b>Git/GitHub</b> y despliegues en <b>Vercel</b> y <b>Render</b>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>🔍 Ver ficha rápida de perfil, filosofía de ingeniería e idiomas</b></summary>
+  <br>
 
 ```yaml
 nombre: Kevin Gregorio Mora Perez
-rol: Desarrollador Full-Stack Junior
-especialidad: Stack PERN (PostgreSQL · Express · React · Node.js)
-enfoque_actual: Arquitectura de bases de datos relacionales, optimización SQL y experiencias 3D
-estado: 🟢 Buscando empresa patrocinadora para etapa práctica SENA & proyectos freelance
-respuesta_contacto: Menos de 24 horas garantizado
+rol: Desarrollador de Software Full-Stack
+stack_principal: TypeScript · Node.js · Express · Socket.IO · PostgreSQL · Prisma · React · Next.js
+modalidad: Remoto, híbrido o presencial (Santander / Área Metropolitana de Bucaramanga)
+disponibilidad: Vinculación laboral · Patrocinio / Contrato de aprendizaje SENA · Proyectos a medida
+idiomas: Español (Nativo) · Inglés Técnico A2 (lectura de documentación y especificaciones)
+filosofia: "Bases de datos limpias, arquitectura predecible y cero fricción para el usuario final."
 ```
 
-<details>
-  <summary><b>🔍 Conoce más detalles sobre mi perfil y metodología</b></summary>
-  <br>
-
-  - 🎯 **En qué destaco:** Diseño de diagramas entidad-relación (ERD) en DBML, normalización relacional hasta 3FN, endpoints seguros con Node.js/Express y maquetación de landings orientadas a conversión inmediata.
-  - 💡 **Filosofía de código:** *"Bases de datos limpias, arquitectura predecible y cero fricción para el usuario final"*.
-  - 🗣️ **Idiomas:** Español (Nativo) · Inglés Técnico (Nivel A2 - comprensión de documentación y especificaciones técnicas).
-  - 🧩 **Habilidades humanas:** Proactividad radical, adaptabilidad inmediata a nuevos frameworks, rigor metodológico con Scrum y comunicación abierta en equipo.
 </details>
 
 ---
 
-### 🛠️ Stack Tecnológico & Herramientas
+### 🛠️ Stack Tecnológico &amp; Herramientas
 
 <p align="center">
-  <img alt="Iconos de Tecnologías de Kevin Mora" src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,js,react,nextjs,tailwind,threejs,html,css,git,github,vscode,postman,vercel&perline=8" />
+  <img alt="Stack Tecnológico de Kevin Mora" src="https://skillicons.dev/icons?i=ts,js,nodejs,express,postgres,prisma,mysql,react,nextjs,tailwind,threejs,docker,git,github,postman,vercel&perline=8" />
 </p>
 
 <table width="100%">
   <thead>
     <tr>
-      <th width="28%">Área</th>
-      <th width="42%">Tecnologías Principales</th>
-      <th width="30%">Especialidad / Enfoque</th>
+      <th width="25%">Dominio</th>
+      <th width="40%">Tecnologías Clave</th>
+      <th width="35%">Aplicación en Proyectos Reales</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>⚙️ <b>Backend & APIs</b></td>
-      <td><code>Node.js</code>, <code>Express.js</code>, <code>REST APIs</code>, <code>JWT</code>, <code>UUID</code></td>
-      <td>Arquitectura modular MVC, manejo de middleware, sesiones seguras con UUID y respuestas tipadas.</td>
+      <td>⚙️ <b>Backend &amp; Tiempo Real</b></td>
+      <td><code>Node.js</code> · <code>Express 5</code> · <code>Socket.IO</code> · <code>REST APIs</code> · <code>JWT</code> · <code>bcrypt</code></td>
+      <td>Arquitectura limpia por capas, 40+ rutas REST autenticadas y 20+ eventos WebSocket en tiempo real.</td>
     </tr>
     <tr>
-      <td>🗄️ <b>Bases de Datos</b></td>
-      <td><code>PostgreSQL</code>, <code>MySQL</code>, <code>DBML</code>, <code>JSONB</code>, <code>SQL DDL/DML</code></td>
-      <td>Modelado relacional robusto, integridad referencial con FKs, analítica en tiempo real con JSONB e indexación.</td>
+      <td>🗄️ <b>Bases de Datos &amp; ORM</b></td>
+      <td><code>PostgreSQL</code> · <code>Prisma ORM</code> · <code>MySQL</code> · <code>DBML</code> · <code>JSONB</code> · <code>UUID</code></td>
+      <td>Esquemas relacionales complejos, llaves foráneas en cascada, prevención de enumeración con UUID y telemetría JSONB.</td>
     </tr>
     <tr>
-      <td>🎨 <b>Frontend & Web 3D</b></td>
-      <td><code>JavaScript (ES6+)</code>, <code>React 18</code>, <code>Next.js 15</code>, <code>Three.js</code>, <code>Tailwind CSS 4</code></td>
-      <td>Interfaces reactivas, Server Components, visualizaciones 3D por WebGL a 60 FPS y microinteracciones fluidas.</td>
+      <td>🎨 <b>Frontend &amp; Web 3D</b></td>
+      <td><code>TypeScript</code> · <code>React 18</code> · <code>Next.js 15</code> · <code>Tailwind CSS 4</code> · <code>Three.js</code></td>
+      <td>Aplicaciones SPA/SSR responsivas, sistemas de diseño limpios, animaciones fluidas y escenas 3D interactivas.</td>
     </tr>
     <tr>
-      <td>🧰 <b>DevOps & Herramientas</b></td>
-      <td><code>Git</code>, <code>GitHub</code>, <code>Vercel</code>, <code>Postman</code>, <code>Scrum</code>, <code>VS Code</code></td>
-      <td>Control de versiones colaborativo con Git, pruebas de endpoints en Postman y despliegues CI/CD en Vercel.</td>
+      <td>🧰 <b>DevOps &amp; Metodología</b></td>
+      <td><code>Docker</code> · <code>Git</code> · <code>GitHub</code> · <code>Vercel</code> · <code>Render</code> · <code>Postman</code> · <code>Scrum</code></td>
+      <td>Entornos reproducibles con Docker Compose, testing de endpoints, despliegues CI/CD y entregas iterativas con Scrum.</td>
     </tr>
   </tbody>
 </table>
 
 ---
 
-### 🚀 Proyectos Destacados
+### 🚀 Casos de Estudio — Proyectos Destacados
 
-#### 1. Memorize Evolutivo — *Arquitectura Relacional & Backend Gamificado*
-> **Especialidad:** Backend & Diseño de Base de Datos · `Node.js` `Express` `PostgreSQL` `DBML`
+#### 1. Memorize Evolutivo — *Videojuego Web Multijugador en Tiempo Real &amp; Arquitectura SQL*
+> **Rol:** Desarrollador Full-Stack &amp; Arquitecto de Base de Datos · `React 18` `TypeScript` `Express 5` `Socket.IO` `Prisma ORM` `PostgreSQL` `Three.js` `Docker`
 
 <p align="center">
-  <a href="https://github.com/kevinmora18" target="_blank">
-    <img src="assets/memorize-preview.jpg" width="100%" alt="Memorize Evolutivo - Diagrama RDBMS y Game HUD" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <a href="https://github.com/kevinmora18/Memorize_Evolutivo">
+    <img src="assets/memorize-real.jpg" width="100%" alt="Memorize Evolutivo — Captura Real del Lobby 3D y Arquitectura Relacional de 23 Tablas" />
   </a>
 </p>
 
-- **El Reto:** Modelar una base de datos relacional de nivel productivo para un sistema de juego de memoria gamificado con progresión, rangos competitivos, misiones diarias y eventos en tiempo real sin saturar la persistencia tradicional.
-- **Solución Técnica:**
-  - 🗄️ **Base de datos de 23 tablas interconectadas** con restricciones de llave foránea (`ON DELETE CASCADE / SET NULL`) garantizando 100% de integridad referencial.
-  - 🔑 **Migración a identificadores únicos globales (UUID)** en lugar de IDs secuenciales para prevenir enumeración maliciosa en sesiones y perfiles de jugadores.
-  - 📊 **Campos JSONB en PostgreSQL** dentro de `game_events` para analítica de eventos semi-estructurados en tiempo real sin requerir costosas tablas satélite.
-  - 🎮 **Lógica de negocio gamificada:** Sistema de recompensas XP, cálculo de rangos y rotación de misiones diarias modelado directamente en el esquema relacional.
-- **Enlaces:** [Repositorio en GitHub](https://github.com/kevinmora18)
+- **El Reto:** Construir un videojuego cognitivo y de memoria en línea capaz de sincronizar partidas multijugador en tiempo real, vinculación móvil mediante código QR, compañeros 3D evolutivos y una economía completa sin sacrificar integridad de datos ni latencia.
+- **Ingeniería &amp; Solución Técnica:**
+  - 🦊 **Compañeros 3D evolutivos &amp; 6 modos de juego:** Evolución por fases, XP, alimentación y habilidades pasivas (*Kitsune*), junto a los modos *Expedición Clásica, Infinito Neuronal, Desafíos/Boss, Relaciones, IA* y *Multijugador en Línea*.
+  - ⚡ **Sincronización en tiempo real:** Salas multijugador (2 a 4 jugadores) y emparejamiento móvil por QR impulsados por **20+ eventos bidireccionales en Socket.IO** y **40+ endpoints REST** en Express 5.
+  - 🗄️ **Motor relacional PostgreSQL de 23 tablas y 26 llaves foráneas:** Gestionado con **Prisma ORM**, restricciones estrictas de integridad referencial, identificadores **UUID** y registro de telemetría de partida mediante columnas **JSONB**.
+  - 🔐 **Seguridad, Economía &amp; Administración:** Autenticación con **JWT + bcrypt**, tienda de monedas/gemas, sistema de 10 rangos competitivos, misiones diarias y panel administrativo completo.
 
----
-
-#### 2. Barbería El Dorado — *Landing Page de Alta Conversión & Agendamiento Express*
-> **Especialidad:** Frontend UI/UX & Conversión · `Next.js 15` `Tailwind CSS 4` `WhatsApp Business API` `Vercel`
-
-<p align="center">
-  <a href="https://proyecto-barber-tan.vercel.app/" target="_blank">
-    <img src="assets/barber-real.jpg" width="100%" alt="Barbería El Dorado - Captura Real del Sitio Web" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+<p>
+  <a href="https://github.com/kevinmora18/Memorize_Evolutivo">
+    <img src="https://img.shields.io/badge/C%C3%B3digo_y_Documentaci%C3%B3n-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositorio Memorize Evolutivo" />
+  </a>
+  <a href="https://portafoleo-kevin-m.vercel.app/#proyectos">
+    <img src="https://img.shields.io/badge/Caso_de_Estudio-Portafolio_3D-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Ver en Portafolio" />
+  </a>
+  <a href="assets/memorize-db-diagram.svg">
+    <img src="https://img.shields.io/badge/Esquema_PostgreSQL-23_Tablas_%C2%B7_26_FKs-336791?style=flat-square&logo=postgresql&logoColor=white" alt="Diagrama SQL 23 Tablas" />
   </a>
 </p>
 
-- **El Reto:** Un negocio local requería digitalizar sus reservas sin costos mensuales de backend, bases de datos complejas ni barreras de registro para los clientes.
-- **Solución Técnica:**
-  - 📲 **Flujo de agendamiento en ~60 segundos:** Enlace inteligente directo a WhatsApp con mensajes dinámicos pre-armados (servicio, barbero seleccionado y horario), logrando cero fricción.
-  - ⚡ **Despliegue estático ultra-rápido en Vercel:** Cero costo de servidor, rendimiento óptimo (Lighthouse 95+) y carga inmediata tanto en móviles como en computadores.
-  - ✂️ **Catálogo dinámico interactivo:** 4 servicios con duración y precios transparentes, galería filtrable de 10 cortes y perfiles individuales de 3 barberos con CTA directo.
-  - 🛠️ **Arquitectura de contenido centralizado:** Todo el contenido (textos, precios, barberos y horarios) se gestiona desde una única estructura de datos, permitiendo modificaciones sin tocar componentes.
-- **Enlaces:** [Ver Demo en Vivo 🚀](https://proyecto-barber-tan.vercel.app/)
+<details>
+  <summary>🗄️ <b>Desplegar Diagrama Entidad-Relación Real de Memorize Evolutivo (PostgreSQL · 23 Tablas · 26 Relaciones FK)</b></summary>
+  <br>
+  <p align="center">
+    <img src="assets/memorize-db-diagram.svg" width="100%" alt="Diagrama Entidad-Relación Real en PostgreSQL — 23 Tablas y 26 Llaves Foráneas" />
+  </p>
+</details>
 
 ---
 
-#### 3. Portafolio Web Interactivo 3D Helix — *WebGL Inmersivo & Glassmorphism*
-> **Especialidad:** Frontend Creativo & Experiencia de Usuario · `React 18` `Three.js` `React Three Fiber` `Tailwind CSS`
+#### 2. Barbería El Dorado — *Landing Page de Alta Conversión &amp; Agendamiento Express*
+> **Rol:** Diseñador UI/UX &amp; Desarrollador Frontend · `Next.js 15` `Tailwind CSS 4` `WhatsApp API` `Vercel`
 
 <p align="center">
-  <a href="https://portafoleo-kevin-m.vercel.app/" target="_blank">
-    <img src="assets/portfolio-real.jpg" width="100%" alt="Portafolio Web de Kevin Mora - Captura Real del Sitio" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <a href="https://proyecto-barber-tan.vercel.app/">
+    <img src="assets/barber-real.jpg" width="100%" alt="Barbería El Dorado — Captura Real del Sitio Web en Producción" />
   </a>
 </p>
 
-- **El Reto:** Crear una carta de presentación interactiva que demuestre dominio de tecnologías de punta más allá de las plantillas estáticas tradicionales.
-- **Solución Técnica:**
-  - 🧬 **Hélice de ADN 3D interactiva:** Generación matemática procedural de nodos con cámara orbital controlada por el usuario y render loop optimizado a 60 FPS estables.
-  - 🎨 **Diseño Glassmorphic Futurista:** Paleta de color obsidiana (`#050914`) con acentos neón cyan (`#49C4FF`) y violeta (`#8B5CF6`), cursores personalizados reactivos y tarjetas flotantes.
-  - 📱 **Soporte responsive universal:** Adaptación táctil y de perspectiva 3D para smartphones, tablets y monitores ultrawide.
-- **Enlaces:** [Ver Portafolio Online 🌐](https://portafoleo-kevin-m.vercel.app/) · [Código en GitHub](https://github.com/kevinmora18)
+- **El Reto:** Digitalizar la captación de clientes y reservas de un negocio local eliminando costos mensuales de servidor, formularios extensos y barreras de registro.
+- **Ingeniería &amp; Solución Técnica:**
+  - 📲 **Reserva guiada en ~60 segundos:** Integración directa con WhatsApp generando mensajes dinámicos pre-estructurados (servicio, barbero y horario elegido) con cero fricción para el cliente.
+  - ✂️ **Catálogo interactivo &amp; datos desacoplados:** 4 servicios detallados, galería filtrable de 10 trabajos y perfiles de 3 barberos gestionados desde una única fuente de datos editable sin tocar componentes.
+  - ⚡ **Rendimiento estático superior:** Despliegue optimizado en Vercel con carga instantánea en dispositivos móviles (Lighthouse 95+) y cero costo operativo de infraestructura.
+
+<p>
+  <a href="https://proyecto-barber-tan.vercel.app/">
+    <img src="https://img.shields.io/badge/Demo_en_Vivo-Visitar_Sitio_Web-D97706?style=flat-square&logo=vercel&logoColor=white" alt="Ver Demo Barbería El Dorado" />
+  </a>
+  <a href="https://portafoleo-kevin-m.vercel.app/#proyectos">
+    <img src="https://img.shields.io/badge/Detalles_del_Caso-Portafolio_3D-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Caso Barbería El Dorado" />
+  </a>
+</p>
 
 ---
 
-### 🎓 Formación Académica & Certificaciones
+#### 3. Portafolio Interactivo 3D Helix — *Vitrina WebGL a 60 FPS &amp; Casos de Estudio*
+> **Rol:** Desarrollador Frontend Creativo · `React 18` `Three.js` `React Three Fiber` `Framer Motion` `Vite`
 
-```
-2025 – 2026  │  SENA C.A.S.A. (Piedecuesta, Santander)
-             │  Tecnología en Análisis y Desarrollo de Software (ADSO) · Ficha 3172526
-             │  • Arquitectura de software, requerimientos, modelado relacional y metodologías ágiles.
-             │
-2024         │  SENA (Bucaramanga, Santander)
-             │  Técnico en Desarrollo de Software
-             │  • Fundamentos de programación lógica, bases de datos relacionales y buenas prácticas.
-             │
-2024         │  Colegio Agroecológico Holanda (Santander)
-             │  Bachiller Académico con Énfasis Agroecológico
-             │  • Pensamiento lógico-matemático, trabajo en equipo y gestión de proyectos.
-```
+<p align="center">
+  <a href="https://portafoleo-kevin-m.vercel.app/">
+    <img src="assets/portfolio-real.jpg" width="100%" alt="Portafolio Web 3D de Kevin Mora — Captura Real" />
+  </a>
+</p>
 
-#### 🏆 Certificaciones Destacadas
-- 🏅 **Inmersión: Agentes de IA para Negocios** — *Alura Latam · Oracle Next Education (ONE)* (2026)
-- 🏅 **Mercadeo y Ventas: Aplicación de Modelo Canvas** — *SENA (40 horas)* (2025)
-- 🏅 **Sinergia Tech: Bilingüismo aplicado con Inteligencia Artificial** — *SENA (8 horas)* (2025)
+- **El Reto:** Diseñar una presentación profesional que combine lectura rápida para reclutadores (casos de estudio 2D y descarga directa de CV) con una demostración técnica de gráficos 3D interactivos en la web.
+- **Ingeniería &amp; Solución Técnica:**
+  - 🧬 **Cilindro helicoidal 3D interactivo:** Posicionamiento trigonométrico de tarjetas 3D con cámara suave, soporte de gestos táctiles (drag &amp; pinch-zoom en móvil) y renderizado estable a 60 FPS.
+  - 📐 **Arquitectura orientada a rendimiento:** Carga diferida de recursos pesados, LCP instantáneo en el Hero y modales detallados de ingeniería con diagramas SQL integrados.
+
+<p>
+  <a href="https://portafoleo-kevin-m.vercel.app/">
+    <img src="https://img.shields.io/badge/Portafolio_3D-Abrir_Experiencia-2563EB?style=flat-square&logo=three.js&logoColor=white" alt="Abrir Portafolio 3D" />
+  </a>
+  <a href="https://portafoleo-kevin-m.vercel.app/CV-Kevin-Mora.pdf">
+    <img src="https://img.shields.io/badge/Hoja_de_Vida-Descargar_PDF-0EA5E9?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV PDF" />
+  </a>
+</p>
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 🎓 Formación Académica &amp; Certificaciones
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="16%">Periodo</th>
+      <th width="46%">Título / Programa</th>
+      <th width="38%">Institución &amp; Enfoque</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>2025 – 2026</b></td>
+      <td><b>Tecnología en Análisis y Desarrollo de Software (ADSO)</b><br><sub>Ficha 3172526 · En formación (listo para etapa práctica)</sub></td>
+      <td><b>SENA C.A.S.A.</b> · Piedecuesta, Santander<br><sub>Arquitectura de software, requerimientos, PostgreSQL y Scrum.</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><b>2024</b></td>
+      <td><b>Técnico en Desarrollo de Software</b><br><sub>Titulado</sub></td>
+      <td><b>SENA</b> · Bucaramanga, Santander<br><sub>Lógica de programación, bases de datos relacionales y buenas prácticas.</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><b>2024</b></td>
+      <td><b>Bachiller Académico con Énfasis Agroecológico</b><br><sub>Graduado</sub></td>
+      <td><b>Colegio Agroecológico Holanda</b> · Santander<br><sub>Pensamiento lógico-matemático y desarrollo de proyectos.</sub></td>
+    </tr>
+  </tbody>
+</table>
+
+**🏆 Formación Complementaria &amp; Certificaciones:**
+- 🏅 **Inmersión: Agentes de IA para Negocios** — *Alura Latam · Oracle Next Education (ONE)* · `2026`
+- 🏅 **Mercadeo y Ventas: Aplicación de Modelo Canvas** — *SENA (40 horas)* · `2025`
+- 🏅 **Sinergia Tech: Bilingüismo Aplicado con Inteligencia Artificial** — *SENA (8 horas)* · `2025`
+
+---
+
+### 📊 Actividad &amp; Estadísticas en GitHub
 
 <div align="center">
-  <table border="0">
+  <table width="100%">
     <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=kevinmora18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050914&title_color=38bdf8&icon_color=c084fc&text_color=94a3b8" alt="GitHub Stats de Kevin Mora" width="100%">
+      <td align="center" width="52%">
+        <img src="https://github-readme-stats.vercel.app/api?username=kevinmora18&show_icons=true&hide_border=true&bg_color=050914&title_color=38bdf8&icon_color=c084fc&text_color=cbd5e1" alt="Estadísticas de GitHub de Kevin Mora" width="100%" />
       </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinmora18&layout=compact&theme=tokyonight&hide_border=true&bg_color=050914&title_color=38bdf8&text_color=94a3b8" alt="Lenguajes más usados por Kevin Mora" width="100%">
+      <td align="center" width="48%">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinmora18&layout=compact&langs_count=6&hide_border=true&bg_color=050914&title_color=38bdf8&text_color=cbd5e1" alt="Lenguajes más usados por Kevin Mora" width="100%" />
       </td>
     </tr>
     <tr>
       <td colspan="2" align="center">
-        <img src="https://streak-stats.demolab.com/?user=kevinmora18&theme=tokyonight&hide_border=true&background=050914&stroke=38bdf8&ring=c084fc&fire=38bdf8&currStreakLabel=38bdf8" alt="Racha de contribuciones de Kevin Mora" width="100%">
+        <img src="https://streak-stats.demolab.com/?user=kevinmora18&hide_border=true&background=050914&stroke=1e293b&ring=38bdf8&fire=c084fc&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="Racha de contribuciones de Kevin Mora" width="100%" />
       </td>
     </tr>
   </table>
@@ -204,27 +285,30 @@ respuesta_contacto: Menos de 24 horas garantizado
 
 ---
 
-### 📫 ¿Hablamos de tu próximo proyecto?
+### 📫 ¿Buscas un desarrollador para tu equipo o un sistema a medida?
 
-Estoy activamente en búsqueda de **empresa patrocinadora para iniciar mi etapa práctica como Tecnólogo SENA ADSO**, así como disponible para **proyectos freelance** de desarrollo web y backend.
+Estoy disponible de inmediato para **vinculación laboral**, **contrato de aprendizaje / patrocinio SENA ADSO** y **desarrollo de software a medida** (aplicaciones web, backends, bases de datos o aterrizajes comerciales).
 
 <div align="center">
 
-| Canal | Contacto | Tiempo de Respuesta |
+| Canal Directo | Enlace | Tiempo de Respuesta |
 | :--- | :--- | :---: |
-| 💬 **WhatsApp Directo** | [**+57 311 828 3129**](https://wa.me/573118283129?text=Hola%20Kevin%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo.) | Inmediato / &lt; 2 horas |
+| 💬 **WhatsApp** | [**+57 311 828 3129 — Iniciar chat directo**](https://wa.me/573118283129?text=Hola%20Kevin%2C%20vi%20tu%20perfil%20de%20GitHub%20y%20quiero%20hablar%20contigo.) | **Inmediato / &lt; 2 horas** |
 | ✉️ **Correo Electrónico** | [**Kevinmora2838@gmail.com**](mailto:Kevinmora2838@gmail.com) | &lt; 24 horas |
 | 💼 **LinkedIn** | [**linkedin.com/in/kevin-mora94aa5738b**](https://www.linkedin.com/in/kevin-mora94aa5738b) | &lt; 24 horas |
-| 🌐 **Portafolio Web 3D** | [**portafoleo-kevin-m.vercel.app**](https://portafoleo-kevin-m.vercel.app/) | Siempre en línea 24/7 |
+| 🌐 **Portafolio 3D &amp; CV** | [**portafoleo-kevin-m.vercel.app**](https://portafoleo-kevin-m.vercel.app/) · [**Descargar CV (PDF)**](https://portafoleo-kevin-m.vercel.app/CV-Kevin-Mora.pdf) | Disponible 24/7 |
 
 <br>
 
-<a href="https://wa.me/573118283129?text=Hola%20Kevin%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo.">
-  <img src="https://img.shields.io/badge/💬_Iniciar_Conversación_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chatear por WhatsApp">
+<a href="https://wa.me/573118283129?text=Hola%20Kevin%2C%20vi%20tu%20perfil%20de%20GitHub%20y%20quiero%20hablar%20contigo.">
+  <img src="https://img.shields.io/badge/Hablemos_por_WhatsApp-Respuesta_R%C3%A1pida-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1120" alt="Escribir por WhatsApp" />
+</a>
+<a href="https://portafoleo-kevin-m.vercel.app/">
+  <img src="https://img.shields.io/badge/Visitar_Portafolio-Experiencia_3D-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1120" alt="Visitar Portafolio 3D" />
 </a>
 
 <br><br>
 
-<sub>Diseñado con dedicación para reflejar código limpio, arquitectura relacional y desarrollo moderno. © 2026 Kevin Gregorio Mora Perez.</sub>
+<sub>Construido con enfoque en arquitectura limpia, bases de datos sólidas y experiencias web modernas · © 2026 Kevin Gregorio Mora Perez</sub>
 
 </div>

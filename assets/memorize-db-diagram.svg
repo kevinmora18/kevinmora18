@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1608 822" width="1608" height="822">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" />
+    </pattern>
+  </defs>
+  <rect width="1608" height="822" fill="#09101F" />
+  <rect width="1608" height="822" fill="url(#dots)" />
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="1608" height="60" fill="#0F172A" />
+  <line x1="0" y1="60" x2="1608" y2="60" stroke="#1E293B" stroke-width="1" />
+  <text x="40" y="37" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Memorize Evolutivo — Arquitectura Relacional PostgreSQL</text>
+  <rect x="1178" y="17" width="120" height="26" rx="13" fill="#1E3A8A" stroke="#3B82F6" stroke-width="1" />
+  <text x="1238" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">23 TABLAS</text>
+  <rect x="1310" y="17" width="128" height="26" rx="13" fill="#1E3A8A" stroke="#3B82F6" stroke-width="1" />
+  <text x="1374" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">26 RELACIONES FK</text>
+  <rect x="1450" y="17" width="118" height="26" rx="13" fill="#2563EB" />
+  <text x="1509" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">UUID + JSONB</text>
+
+  <!-- FK Connector Lines -->
+  <g><path d="M154 234 V251 H1454 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V159 H414 V84" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V159 H1194 V84" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V251 H674 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V251 H154 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 418 V343 H414 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V251 H414 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M414 786 V711 H674 V636" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V435 H674 V636" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V251 H1194 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V159 H1454 V84" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V251 H934 V268" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V159 H674 V84" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H154 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 602 V527 H414 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H414 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H674 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H674 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H934 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H934 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V343 H1194 V452" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V159 H934 V84" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M1454 602 V619 H154 V636" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V435 H154 V636" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M934 786 V711 H1194 V636" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /><path d="M154 234 V435 H1194 V636" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.35" fill="none" /></g>
+
+  <!-- 23 Real Tables -->
+  <g>
+    <g>
+      <rect x="40" y="84" width="228" height="150" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-width="1.6" />
+      <path d="M40 92 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#2563EB" />
+      <text x="50" y="102" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">users</text>
+      <text x="258" y="102" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">14 cols</text>
+      
+      <text x="50" y="127" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="234" y="127" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="127" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="50" y="143" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">email</text>
+      <text x="258" y="143" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="159" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">username</text>
+      <text x="258" y="159" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="175" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">level</text>
+      <text x="258" y="175" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="50" y="191" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">xp</text>
+      <text x="258" y="191" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="50" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">coins</text>
+      <text x="258" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="50" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+8 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="300" y="84" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M300 92 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="310" y="102" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">player_stats</text>
+      <text x="518" y="102" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">11 cols</text>
+      
+      <text x="310" y="127" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="494" y="127" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="127" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="310" y="143" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="494" y="143" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="143" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="310" y="159" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">gamesPlayed</text>
+      <text x="518" y="159" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="310" y="175" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">gamesWon</text>
+      <text x="518" y="175" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="310" y="191" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">totalScore</text>
+      <text x="518" y="191" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">bigint</text>
+      
+    
+      <text x="310" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">bestScore</text>
+      <text x="518" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="310" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+5 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="560" y="84" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M560 92 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="570" y="102" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">user_settings</text>
+      <text x="778" y="102" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">12 cols</text>
+      
+      <text x="570" y="127" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="754" y="127" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="127" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="570" y="143" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="754" y="143" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="143" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="570" y="159" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">soundEnabled</text>
+      <text x="778" y="159" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    
+      <text x="570" y="175" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">musicEnabled</text>
+      <text x="778" y="175" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    
+      <text x="570" y="191" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">soundVolume</text>
+      <text x="778" y="191" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="570" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">musicVolume</text>
+      <text x="778" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="570" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="820" y="84" width="228" height="118" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M820 92 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="830" y="102" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">user_currency</text>
+      <text x="1038" y="102" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">5 cols</text>
+      
+      <text x="830" y="127" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1014" y="127" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="127" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="830" y="143" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1014" y="143" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="143" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="830" y="159" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">coins</text>
+      <text x="1038" y="159" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="830" y="175" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">gems</text>
+      <text x="1038" y="175" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="830" y="191" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">updatedAt</text>
+      <text x="1038" y="191" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="1080" y="84" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1080 92 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1090" y="102" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">inventories</text>
+      <text x="1298" y="102" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">12 cols</text>
+      
+      <text x="1090" y="127" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1274" y="127" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="127" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1090" y="143" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1274" y="143" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="143" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1090" y="159" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">ownedPacks</text>
+      <text x="1298" y="159" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text[]</text>
+      
+    
+      <text x="1090" y="175" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">ownedFrames</text>
+      <text x="1298" y="175" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text[]</text>
+      
+    
+      <text x="1090" y="191" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">ownedSkins</text>
+      <text x="1298" y="191" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text[]</text>
+      
+    
+      <text x="1090" y="207" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">ownedBoards</text>
+      <text x="1298" y="207" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text[]</text>
+      
+    <text x="1090" y="223" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="1340" y="84" width="228" height="118" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1340 92 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1350" y="102" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">unlocked_items</text>
+      <text x="1558" y="102" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">5 cols</text>
+      
+      <text x="1350" y="127" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1534" y="127" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1558" y="127" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1350" y="143" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1534" y="143" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1558" y="143" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1350" y="159" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">itemType</text>
+      <text x="1558" y="159" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="175" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">itemId</text>
+      <text x="1558" y="175" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="191" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">unlockedAt</text>
+      <text x="1558" y="191" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="40" y="268" width="228" height="150" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-width="1.6" />
+      <path d="M40 276 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#2563EB" />
+      <text x="50" y="286" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">game_sessions</text>
+      <text x="258" y="286" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">12 cols</text>
+      
+      <text x="50" y="311" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="234" y="311" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="311" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="50" y="327" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="234" y="327" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="327" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="50" y="343" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">gameMode</text>
+      <text x="258" y="343" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="359" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">universe</text>
+      <text x="258" y="359" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="375" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">levelReached</text>
+      <text x="258" y="375" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="50" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">score</text>
+      <text x="258" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="50" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="300" y="268" width="228" height="134" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-width="1.6" />
+      <path d="M300 276 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#2563EB" />
+      <text x="310" y="286" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">game_events</text>
+      <text x="518" y="286" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">6 cols</text>
+      
+      <text x="310" y="311" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="494" y="311" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="311" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="310" y="327" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="494" y="327" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="327" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="310" y="343" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">sessionId</text>
+      <text x="494" y="343" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="343" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="310" y="359" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">eventType</text>
+      <text x="518" y="359" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="310" y="375" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">eventData</text>
+      <text x="518" y="375" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">jsonb</text>
+      
+    
+      <text x="310" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">createdAt</text>
+      <text x="518" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="560" y="268" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M560 276 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="570" y="286" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">matches</text>
+      <text x="778" y="286" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">11 cols</text>
+      
+      <text x="570" y="311" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="754" y="311" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="311" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="570" y="327" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="754" y="327" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="327" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="570" y="343" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">mode</text>
+      <text x="778" y="343" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="570" y="359" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">level</text>
+      <text x="778" y="359" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="570" y="375" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">score</text>
+      <text x="778" y="375" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="570" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">accuracy</text>
+      <text x="778" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="570" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+5 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="820" y="268" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M820 276 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="830" y="286" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">boss_defeats</text>
+      <text x="1038" y="286" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">8 cols</text>
+      
+      <text x="830" y="311" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1014" y="311" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="311" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="830" y="327" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1014" y="327" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="327" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="830" y="343" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">bossType</text>
+      <text x="1038" y="343" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="359" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">universe</text>
+      <text x="1038" y="359" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="375" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">timeTaken</text>
+      <text x="1038" y="375" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="830" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">attempts</text>
+      <text x="1038" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="830" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="1080" y="268" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1080 276 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1090" y="286" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">leaderboard_entries</text>
+      <text x="1298" y="286" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">8 cols</text>
+      
+      <text x="1090" y="311" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1274" y="311" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="311" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1090" y="327" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1274" y="327" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="327" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1090" y="343" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">leaderboardType</text>
+      <text x="1298" y="343" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1090" y="359" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">score</text>
+      <text x="1298" y="359" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">bigint</text>
+      
+    
+      <text x="1090" y="375" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">rank</text>
+      <text x="1298" y="375" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="1090" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">metadata</text>
+      <text x="1298" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">jsonb</text>
+      
+    <text x="1090" y="407" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="1340" y="268" width="228" height="134" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1340 276 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1350" y="286" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">admin_logs</text>
+      <text x="1558" y="286" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">6 cols</text>
+      
+      <text x="1350" y="311" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1534" y="311" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1558" y="311" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1350" y="327" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">adminId</text>
+      <text x="1534" y="327" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1558" y="327" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1350" y="343" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">action</text>
+      <text x="1558" y="343" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="359" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">targetId</text>
+      <text x="1558" y="359" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="375" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">details</text>
+      <text x="1558" y="375" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="391" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">createdAt</text>
+      <text x="1558" y="391" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="40" y="452" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M40 460 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="50" y="470" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">rooms</text>
+      <text x="258" y="470" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">12 cols</text>
+      
+      <text x="50" y="495" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="234" y="495" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="495" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="50" y="511" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">name</text>
+      <text x="258" y="511" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="527" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">code</text>
+      <text x="258" y="527" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="543" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">creatorId</text>
+      <text x="234" y="543" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="543" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="50" y="559" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">maxPlayers</text>
+      <text x="258" y="559" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="50" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isStarted</text>
+      <text x="258" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    <text x="50" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+6 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="300" y="452" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M300 460 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="310" y="470" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">room_players</text>
+      <text x="518" y="470" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">8 cols</text>
+      
+      <text x="310" y="495" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="494" y="495" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="495" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="310" y="511" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">roomId</text>
+      <text x="494" y="511" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="511" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="310" y="527" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="494" y="527" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="527" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="310" y="543" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">teamId</text>
+      <text x="518" y="543" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="310" y="559" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">score</text>
+      <text x="518" y="559" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="310" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isReady</text>
+      <text x="518" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    <text x="310" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="560" y="452" width="228" height="134" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M560 460 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="570" y="470" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">friendships</text>
+      <text x="778" y="470" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">6 cols</text>
+      
+      <text x="570" y="495" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="754" y="495" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="495" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="570" y="511" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="754" y="511" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="511" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="570" y="527" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">friendId</text>
+      <text x="754" y="527" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="527" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="570" y="543" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">status</text>
+      <text x="778" y="543" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="570" y="559" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">createdAt</text>
+      <text x="778" y="559" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+      <text x="570" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">acceptedAt</text>
+      <text x="778" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="820" y="452" width="228" height="134" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M820 460 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="830" y="470" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">friend_requests</text>
+      <text x="1038" y="470" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">6 cols</text>
+      
+      <text x="830" y="495" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1014" y="495" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="495" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="830" y="511" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">senderId</text>
+      <text x="1014" y="511" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="511" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="830" y="527" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">receiverId</text>
+      <text x="1014" y="527" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="527" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="830" y="543" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">status</text>
+      <text x="1038" y="543" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="559" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">createdAt</text>
+      <text x="1038" y="559" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+      <text x="830" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">respondedAt</text>
+      <text x="1038" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="1080" y="452" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1080 460 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1090" y="470" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">notifications</text>
+      <text x="1298" y="470" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">9 cols</text>
+      
+      <text x="1090" y="495" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1274" y="495" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="495" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1090" y="511" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1274" y="511" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="511" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1090" y="527" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">notificationType</text>
+      <text x="1298" y="527" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1090" y="543" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">title</text>
+      <text x="1298" y="543" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1090" y="559" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">message</text>
+      <text x="1298" y="559" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1090" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">data</text>
+      <text x="1298" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">jsonb</text>
+      
+    <text x="1090" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="1340" y="452" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1340 460 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1350" y="470" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">shop_items</text>
+      <text x="1558" y="470" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">9 cols</text>
+      
+      <text x="1350" y="495" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1534" y="495" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1558" y="495" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1350" y="511" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">itemId</text>
+      <text x="1558" y="511" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="527" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">name</text>
+      <text x="1558" y="527" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="543" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">description</text>
+      <text x="1558" y="543" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="559" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">itemType</text>
+      <text x="1558" y="559" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="1350" y="575" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">priceCoins</text>
+      <text x="1558" y="575" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="1350" y="591" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="40" y="636" width="228" height="134" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M40 644 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="50" y="654" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">user_purchases</text>
+      <text x="258" y="654" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">6 cols</text>
+      
+      <text x="50" y="679" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="234" y="679" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="679" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="50" y="695" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="234" y="695" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="695" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="50" y="711" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">itemId</text>
+      <text x="234" y="711" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="258" y="711" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="50" y="727" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">pricePaid</text>
+      <text x="258" y="727" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="50" y="743" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">currencyType</text>
+      <text x="258" y="743" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="50" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">purchasedAt</text>
+      <text x="258" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">timestamp</text>
+      
+    
+    </g>
+  
+    <g>
+      <rect x="300" y="636" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M300 644 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="310" y="654" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">achievements</text>
+      <text x="518" y="654" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">8 cols</text>
+      
+      <text x="310" y="679" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="494" y="679" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="518" y="679" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="310" y="695" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">achievementId</text>
+      <text x="518" y="695" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="310" y="711" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">name</text>
+      <text x="518" y="711" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="310" y="727" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">description</text>
+      <text x="518" y="727" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="310" y="743" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">icon</text>
+      <text x="518" y="743" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="310" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">xpReward</text>
+      <text x="518" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="310" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+2 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="560" y="636" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M560 644 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="570" y="654" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">user_achievements</text>
+      <text x="778" y="654" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">7 cols</text>
+      
+      <text x="570" y="679" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="754" y="679" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="679" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="570" y="695" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="754" y="695" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="695" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="570" y="711" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">achievementId</text>
+      <text x="754" y="711" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="778" y="711" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="570" y="727" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">progress</text>
+      <text x="778" y="727" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="570" y="743" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">target</text>
+      <text x="778" y="743" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="570" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isCompleted</text>
+      <text x="778" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    <text x="570" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+1 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="820" y="636" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M820 644 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="830" y="654" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">daily_missions</text>
+      <text x="1038" y="654" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">10 cols</text>
+      
+      <text x="830" y="679" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1014" y="679" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1038" y="679" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="830" y="695" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">missionId</text>
+      <text x="1038" y="695" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="711" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">name</text>
+      <text x="1038" y="711" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="727" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">description</text>
+      <text x="1038" y="727" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="743" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">missionType</text>
+      <text x="1038" y="743" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      
+    
+      <text x="830" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">target</text>
+      <text x="1038" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    <text x="830" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+4 columnas mas...</text>
+    </g>
+  
+    <g>
+      <rect x="1080" y="636" width="228" height="150" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <path d="M1080 644 a8 8 0 0 1 8 -8 h212 a8 8 0 0 1 8 8 v20 h-228 z" fill="#1E3A8A" />
+      <text x="1090" y="654" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">user_daily_missions</text>
+      <text x="1298" y="654" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#BFDBFE">9 cols</text>
+      
+      <text x="1090" y="679" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#F8FAFC" font-weight="700">id</text>
+      <text x="1274" y="679" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="679" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#60A5FA">PK</text>
+    
+      <text x="1090" y="695" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">userId</text>
+      <text x="1274" y="695" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="695" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1090" y="711" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#93C5FD" font-weight="400">missionId</text>
+      <text x="1274" y="711" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">text</text>
+      <text x="1298" y="711" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">FK</text>
+    
+      <text x="1090" y="727" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">progress</text>
+      <text x="1298" y="727" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">integer</text>
+      
+    
+      <text x="1090" y="743" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isCompleted</text>
+      <text x="1298" y="743" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    
+      <text x="1090" y="759" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#CBD5E1" font-weight="400">isClaimed</text>
+      <text x="1298" y="759" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#64748B">boolean</text>
+      
+    <text x="1090" y="775" font-family="Inter,Arial,sans-serif" font-size="9.5" fill="#64748B">+3 columnas mas...</text>
+    </g>
+  </g>
+</svg>
