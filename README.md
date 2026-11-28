@@ -202,19 +202,20 @@ filosofia: "Bases de datos limpias, arquitectura predecible y cero fricción par
 
 ---
 
-#### 3. Portafolio Interactivo 3D Helix — *Vitrina WebGL a 60 FPS &amp; Casos de Estudio*
+#### 3. Portafolio Interactivo 3D Helix — *Diseño Limpio Editorial &amp; Vitrina WebGL a 60 FPS*
 > **Rol:** Desarrollador Frontend Creativo · `React 18` `Three.js` `React Three Fiber` `Framer Motion` `Vite`
 
 <p align="center">
   <a href="https://portafoleo-kevin-m.vercel.app/">
-    <img src="assets/portfolio-real.jpg" width="100%" alt="Portafolio Web 3D de Kevin Mora — Captura Real" />
+    <img src="assets/portfolio-real.jpg" width="100%" alt="Portafolio Web 3D de Kevin Mora — Nuevo Diseño Limpio y Vitrina Cilíndrica 3D" />
   </a>
 </p>
 
-- **El Reto:** Diseñar una presentación profesional que combine lectura rápida para reclutadores (casos de estudio 2D y descarga directa de CV) con una demostración técnica de gráficos 3D interactivos en la web.
+- **El Reto:** Rediseñar la carta de presentación profesional combinando una interfaz clara, minimalista y de lectura inmediata para reclutadores (`#F8FAFC` + `#2563EB`) con una vitrina interactiva 3D en azul marino sin penalizar el tiempo de carga inicial.
 - **Ingeniería &amp; Solución Técnica:**
-  - 🧬 **Cilindro helicoidal 3D interactivo:** Posicionamiento trigonométrico de tarjetas 3D con cámara suave, soporte de gestos táctiles (drag &amp; pinch-zoom en móvil) y renderizado estable a 60 FPS.
-  - 📐 **Arquitectura orientada a rendimiento:** Carga diferida de recursos pesados, LCP instantáneo en el Hero y modales detallados de ingeniería con diagramas SQL integrados.
+  - 🎨 **Nuevo diseño limpio + vitrina 3D contenida:** Hero de carga instantánea con acceso en 1 clic al CV en PDF, seguido de un visor cilíndrico 3D enmarcado y una grilla 2D escaneable de casos de estudio.
+  - 🧬 **Cilindro helicoidal 3D interactivo:** Posicionamiento trigonométrico de tarjetas con control directo por arrastre, teclado y gestos móviles (drag &amp; pinch-zoom) a 60 FPS estables.
+  - ⚡ **Rendimiento optimizado:** Montaje diferido (`IntersectionObserver` + `React.lazy`) del lienzo WebGL y fuentes 3D para lograr cero bloqueo en el primer pintado (LCP).
 
 <p>
   <a href="https://portafoleo-kevin-m.vercel.app/">
